@@ -1,0 +1,24 @@
+vinci|Museo Leonardiano di Vinci|Biografia di Leonardo|https://museoleonardiano.it/leonardo-da-vinci/biografia/
+life|Royal Collection Trust|La vita di Leonardo da Vinci · EN|https://www.rct.uk/articles/the-life-of-leonardo-da-vinci
+angel|Gallerie degli Uffizi|Il Battesimo di Cristo|https://www.uffizi.it/opere/verrocchio-leonardo-battesimo-di-cristo
+lisa|Musée du Louvre|La Gioconda, scheda dell’opera · FR|https://collections.louvre.fr/en/ark:/53355/cl010062370
+smile|Musée du Louvre|Il sorriso e lo sfumato · EN|https://musee.louvre.fr/en/explore/visitor-trails/the-louvre-s-masterpieces/a-superstar-and-a-wedding-crowd
+cena|Museo del Cenacolo Vinciano|L’Ultima Cena|https://cenacolovinciano.org/museo/le-opere/ultima-cena-leonardo-da-vinci-1452-1519/
+dry|Museo del Cenacolo Vinciano|Dietro le quinte, la tecnica a secco|https://cenacolovinciano.org/museo/dietro-le-quinte/
+space|Museo del Cenacolo Vinciano|La prospettiva e i moti dell’animo|https://cenacolovinciano.org/story/una-potente-macchina-teatrale/
+vit|Gallerie dell’Accademia di Venezia|Studio di proporzioni del corpo, detto Uomo vitruviano|https://www.gallerieaccademia.it/opera/studio-di-proporzioni-del-corpo-noto-come-uomo-vitruviano/
+body|Royal Collection Trust|Leonardo e l’anatomia · EN|https://www.rct.uk/articles/leonardos-study-of-anatomy
+fly|Museo Galileo|L’uomo-uccello e gli studi sul volo|https://mostre.museogalileo.it/codiceleicester/it/il-volo/5-l-uomo-uccello
+air|Museo Nazionale Scienza e Tecnologia Leonardo da Vinci|Modello di vite aerea|https://collezioni-online.museoscienza.org/detail/IT-MUST-NTR001-008305/modello-vite-aerea
+car|Museo Galileo|Il carro automotore|https://mostre.museogalileo.it/motus/it/il-carro-automotore.html
+stage|Museo Nazionale Scienza e Tecnologia Leonardo da Vinci|Gallerie Leonardo, Il teatro delle macchine · PDF|https://www.museoscienza.org/besrv/sites/default/files/2020-02/CARTELLA_STAMPA_NGL_low.pdf#page=11
+ink|Museum of Science, Boston|La scrittura a specchio · EN|https://www.mos.org/leonardo/activities/mirror-writing.html
+water|Museo Galileo|Trasmutazioni d’aria e acqua|https://mostre.museogalileo.it/codiceleicester/it/l-acqua/16-trasmutazioni-d-aria-e-acqua
+ann|Gallerie degli Uffizi|Annunciazione|https://www.uffizi.it/opere/annunciazione
+dama|Museo Nazionale di Cracovia|La Dama con l’ermellino · EN|https://mnk.pl/en/collections/lady-with-an-ermine/
+imola|Royal Collection Trust|Pianta di Imola · EN|https://www.rct.uk/collection/912284/a-map-of-imola
+salai|Pinacoteca Ambrosiana|Gian Giacomo Caprotti, detto Salaì|https://www.ambrosiana.it/scopri/capolavori/testa-di-cristo-redentore-salai/
+para|Museo Nazionale Scienza e Tecnologia Leonardo da Vinci|Paracadute|https://collezioni-online.museoscienza.org/detail/IT-MUST-NTR001-008405/paracadute
+guerra|Museo Nazionale Scienza e Tecnologia Leonardo da Vinci|Carro coperto da guerra|https://collezioni-online.museoscienza.org/detail/IT-MUST-NTR001-008238/carro-coperto-guerra
+porte|Museo Nazionale Scienza e Tecnologia Leonardo da Vinci|Le porte della Conca di San Marco · PDF|https://www.museoscienza.org/besrv/sites/default/files/2020-02/CARTELLA_STAMPA_NGL_low.pdf#page=20
+bici|Museo Galileo|Codice Atlantico, nota critica sul disegno della bicicletta|https://teche.museogalileo.it/leonardo/foglio/index.html?lang=it&num=ATL.0266.1
